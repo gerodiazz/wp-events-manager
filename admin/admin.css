@@ -1,0 +1,14 @@
+/* WP aadmin estilos */
+
+.wpem-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.wpem-status--confirmed { background: #d4edda; color: #155724; }
+.wpem-status--waitlist  { background: #fff3cd; color: #856404; }
+.wpem-status--cancelled { background: #f8d7da; color: #721c24; }
