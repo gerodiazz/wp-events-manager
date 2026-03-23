@@ -1,9 +1,4 @@
--- WP Events Manager — Sample Data
--- Import via: wp db import sample-data.sql
--- (Assumes WordPress is already installed and tables use the default 'wp_' prefix)
--- ─────────────────────────────────────────────────────────────────────────────
 
--- ── Event Type terms ──────────────────────────────────────────────────────────
 INSERT INTO `wp_terms` (`term_id`, `name`, `slug`, `term_group`) VALUES
 (100, 'Conference', 'conference', 0),
 (101, 'Workshop',   'workshop',   0),
